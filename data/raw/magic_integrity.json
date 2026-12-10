@@ -1,0 +1,63 @@
+{
+  "kind": "Downloaded data integrity audit only; no explainer or research experiment run",
+  "source_url": "https://archive.ics.uci.edu/static/public/159/magic+gamma+telescope.zip",
+  "sha256_zip": "252e0a78333c108d0ea54537b61154aa781e95a15675e65ddf9b76993617191d",
+  "sha256_data": "e9314b7ebd4b4b59a3b3d65f7316663963777b16a46786877651dbbaa640b36a",
+  "rows": 19020,
+  "numeric_features": 10,
+  "finite": true,
+  "labels": {
+    "g": 12332,
+    "h": 6688
+  },
+  "unique_feature_rows": 18905,
+  "rows_beyond_unique_feature_rows": 115,
+  "minimum": [
+    4.2835,
+    0.0,
+    1.9413,
+    0.0131,
+    0.0003,
+    -457.9161,
+    -331.78,
+    -205.8947,
+    0.0,
+    1.2826
+  ],
+  "maximum": [
+    334.177,
+    256.382,
+    5.3233,
+    0.893,
+    0.6752,
+    575.2407,
+    238.321,
+    179.851,
+    90.0,
+    495.561
+  ],
+  "duplicate_feature_groups": 115,
+  "conflicting_label_duplicate_groups": 0,
+  "split_requirement": "Keep identical feature vectors in the same split; disclose duplicate/group policy, do not treat duplicates across train/test as independent",
+  "dataset_name": "MAGIC Gamma Telescope",
+  "uci_id": 159,
+  "doi": "10.24432/C52C8B",
+  "creator": "R. Bock",
+  "license": "CC BY 4.0",
+  "dataset_page": "https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope",
+  "audited_at": "2026-11-04",
+  "columns": [
+    "fLength",
+    "fWidth",
+    "fSize",
+    "fConc",
+    "fConc1",
+    "fAsym",
+    "fM3Long",
+    "fM3Trans",
+    "fAlpha",
+    "fDist",
+    "class"
+  ],
+  "header": false
+}

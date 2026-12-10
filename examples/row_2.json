@@ -1,0 +1,173 @@
+{
+  "source": "coursework_v2/bank_2_0_actual.json",
+  "anchor_row": 2,
+  "seed": 0,
+  "regime": "actual",
+  "weighting": "OFF",
+  "target": "hadron",
+  "features": [
+    "fLength",
+    "fWidth",
+    "fSize",
+    "fConc",
+    "fConc1",
+    "fAsym",
+    "fM3Long",
+    "fM3Trans",
+    "fAlpha",
+    "fDist"
+  ],
+  "coordinates": "Training-standardized values. Null endpoints are unbounded.",
+  "rules": [
+    {
+      "method": "pure",
+      "box": {
+        "lower": [
+          0.4277953505516052,
+          1.0711877346038818,
+          0.6396452188491821,
+          -1.9723964929580688,
+          -1.9007309675216675,
+          -2.5322248935699463,
+          -5.552286148071289,
+          -6.618242263793945,
+          -0.5782268047332764,
+          -0.8661178350448608
+        ],
+        "upper": [
+          4.2607550621032715,
+          6.3844075202941895,
+          4.110721111297607,
+          -0.5551725625991821,
+          -0.7132255434989929,
+          3.2160327434539795,
+          2.4464807510375977,
+          2.8023087978363037,
+          2.3596765995025635,
+          3.051682710647583
+        ],
+        "atomic_bounds": 20,
+        "features": 10
+      },
+      "status": "selected",
+      "evaluation": {
+        "reference_n": 40,
+        "covered_n": 24,
+        "correct_n": 24,
+        "incorrect_n": 0,
+        "coverage": 0.6,
+        "agreement": 1.0,
+        "correct_mass": 0.6,
+        "incorrect_mass": 0.0,
+        "weight_total": 18.411758038644415,
+        "covered_weight": 11.835471583638864,
+        "correct_weight": 11.835471583638864,
+        "weighted_coverage": 0.6428213731028514,
+        "weighted_agreement": 1.0,
+        "covered_ess": 22.710199797896045,
+        "support_lt20": false,
+        "weighted_support_lt20": false
+      }
+    },
+    {
+      "method": "weak",
+      "box": {
+        "lower": [
+          0.0025243323761969805,
+          0.7517576813697815,
+          0.12355385720729828,
+          -1.9822306632995605,
+          -1.9007309675216675,
+          -3.891725540161133,
+          -5.552286148071289,
+          -6.618242263793945,
+          -1.00113844871521,
+          -2.197770833969116
+        ],
+        "upper": [
+          4.343550682067871,
+          6.511532783508301,
+          4.2858686447143555,
+          -0.25686711072921753,
+          0.042623959481716156,
+          5.386545658111572,
+          2.753190517425537,
+          3.0429883003234863,
+          2.378424882888794,
+          3.051682710647583
+        ],
+        "atomic_bounds": 20,
+        "features": 10
+      },
+      "status": "selected",
+      "evaluation": {
+        "reference_n": 40,
+        "covered_n": 37,
+        "correct_n": 36,
+        "incorrect_n": 1,
+        "coverage": 0.925,
+        "agreement": 0.972972972972973,
+        "correct_mass": 0.9,
+        "incorrect_mass": 0.025,
+        "weight_total": 18.411758038644415,
+        "covered_weight": 17.138470471800538,
+        "correct_weight": 16.65977984041017,
+        "weighted_coverage": 0.9308437812309192,
+        "weighted_agreement": 0.9720692326553877,
+        "covered_ess": 35.20450815873386,
+        "support_lt20": false,
+        "weighted_support_lt20": false
+      }
+    },
+    {
+      "method": "tree",
+      "box": {
+        "lower": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          -0.2948809862136841,
+          null
+        ],
+        "upper": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "atomic_bounds": 1,
+        "features": 1
+      },
+      "status": "selected",
+      "evaluation": {
+        "reference_n": 40,
+        "covered_n": 35,
+        "correct_n": 35,
+        "incorrect_n": 0,
+        "coverage": 0.875,
+        "agreement": 1.0,
+        "correct_mass": 0.875,
+        "incorrect_mass": 0.0,
+        "weight_total": 18.411758038644415,
+        "covered_weight": 16.293075118632093,
+        "correct_weight": 16.293075118632093,
+        "weighted_coverage": 0.8849277230579817,
+        "weighted_agreement": 1.0,
+        "covered_ess": 33.26569219251893,
+        "support_lt20": false,
+        "weighted_support_lt20": false
+      }
+    }
+  ]
+}

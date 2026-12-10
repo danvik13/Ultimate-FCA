@@ -1,0 +1,359 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="950" viewBox="0 0 920 950">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#999"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="15" y="22">Induced concept fragment: arrows specific to general; labels ID / support / purity</text>
+<path d="M80,60 L220,60" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L360,145" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L500,230" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L360,60" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L500,145" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L780,230" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L360,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L500,60" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L640,145" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L500,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L640,60" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L780,145" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L780,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L780,60" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L80,230" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L640,230" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L80,145" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L220,230" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,60 L220,145" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L80,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L640,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L360,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L220,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L360,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L500,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,60 L640,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,145 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,145 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,145 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,145 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L80,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L360,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,230 L780,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,400 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,400 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,485 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,485 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,485 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,485 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,570 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,655 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,740 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L780,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L220,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L640,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L360,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L360,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L220,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L500,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,60 L220,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,145 L780,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L80,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,230 L780,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,400 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,400 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,400 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,400 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,400 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,400 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,485 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,655 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,655 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,655 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,655 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,655 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,740 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,60 L220,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,60 L80,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,145 L80,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,145 L640,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,145 L360,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,145 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,315 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,315 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,315 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,315 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,315 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,400 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,400 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,400 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,400 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,485 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,485 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,485 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,485 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,485 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,570 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,655 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,740 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,60 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,60 L220,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,60 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L80,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L640,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L360,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L220,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,145 L80,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,315 L80,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,315 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,315 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,315 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,315 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,315 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,315 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,315 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,315 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,485 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,485 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,485 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,485 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,570 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,570 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,570 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,740 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,740 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L80,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L80,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L80,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L360,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L220,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L500,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,60 L780,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,230 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,230 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,230 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,230 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,230 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,230 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,400 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,400 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,400 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,400 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,400 L220,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,400 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,485 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,485 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,485 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,570 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,570 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,570 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,570 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,655 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,740 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,145 L640,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,145 L780,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,145 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,145 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,145 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,145 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,145 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L220,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,230 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,315 L360,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,315 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,315 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,315 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,315 L360,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,315 L500,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,400 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,400 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,485 L640,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,485 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,485 L780,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M500,485 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,570 L500,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L780,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L640,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L220,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L80,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L80,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L500,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L640,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L360,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L360,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L220,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L360,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L500,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L500,485" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L780,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,145 L360,230" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,230 L220,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M360,230 L220,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M220,315 L640,315" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,315 L80,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,315 L640,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,315 L80,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,315 L220,740" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M640,315 L780,400" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,400 L80,570" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M80,570 L780,655" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<path d="M780,655 L80,825" stroke="#999" fill="none" marker-end="url(#arrow)"/>
+<rect x="22" y="45" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="66" font-size="12">1 / 1 / 1.00</text>
+<rect x="162" y="45" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="66" font-size="12">2 / 2 / 1.00</text>
+<rect x="302" y="45" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="66" font-size="12">10 / 2 / 1.00</text>
+<rect x="442" y="45" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="66" font-size="12">18 / 2 / 1.00</text>
+<rect x="582" y="45" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="66" font-size="12">26 / 2 / 1.00</text>
+<rect x="722" y="45" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="66" font-size="12">34 / 2 / 1.00</text>
+<rect x="22" y="130" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="151" font-size="12">42 / 2 / 1.00</text>
+<rect x="162" y="130" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="151" font-size="12">48 / 2 / 1.00</text>
+<rect x="302" y="130" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="151" font-size="12">3 / 3 / 1.00</text>
+<rect x="442" y="130" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="151" font-size="12">11 / 3 / 1.00</text>
+<rect x="582" y="130" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="151" font-size="12">19 / 3 / 1.00</text>
+<rect x="722" y="130" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="151" font-size="12">27 / 3 / 1.00</text>
+<rect x="22" y="215" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="236" font-size="12">35 / 3 / 1.00</text>
+<rect x="162" y="215" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="236" font-size="12">43 / 3 / 1.00</text>
+<rect x="302" y="215" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="236" font-size="12">49 / 4 / 0.75</text>
+<rect x="442" y="215" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="236" font-size="12">4 / 6 / 1.00</text>
+<rect x="582" y="215" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="236" font-size="12">36 / 6 / 1.00</text>
+<rect x="722" y="215" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="236" font-size="12">12 / 7 / 1.00</text>
+<rect x="22" y="300" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="321" font-size="12">28 / 8 / 1.00</text>
+<rect x="162" y="300" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="321" font-size="12">50 / 8 / 0.75</text>
+<rect x="302" y="300" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="321" font-size="12">44 / 12 / 1.00</text>
+<rect x="442" y="300" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="321" font-size="12">20 / 16 / 1.00</text>
+<rect x="582" y="300" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="321" font-size="12">51 / 16 / 0.88</text>
+<rect x="722" y="300" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="321" font-size="12">29 / 18 / 1.00</text>
+<rect x="22" y="385" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="406" font-size="12">21 / 21 / 1.00</text>
+<rect x="162" y="385" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="406" font-size="12">37 / 21 / 1.00</text>
+<rect x="302" y="385" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="406" font-size="12">13 / 27 / 1.00</text>
+<rect x="442" y="385" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="406" font-size="12">45 / 32 / 1.00</text>
+<rect x="582" y="385" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="406" font-size="12">5 / 36 / 1.00</text>
+<rect x="722" y="385" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="406" font-size="12">52 / 37 / 0.81</text>
+<rect x="22" y="470" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="491" font-size="12">22 / 52 / 0.96</text>
+<rect x="162" y="470" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="491" font-size="12">14 / 55 / 0.93</text>
+<rect x="302" y="470" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="491" font-size="12">38 / 61 / 0.98</text>
+<rect x="442" y="470" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="491" font-size="12">46 / 72 / 1.00</text>
+<rect x="582" y="470" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="491" font-size="12">30 / 74 / 0.93</text>
+<rect x="722" y="470" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="491" font-size="12">6 / 76 / 0.89</text>
+<rect x="22" y="555" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="576" font-size="12">53 / 92 / 0.72</text>
+<rect x="162" y="555" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="576" font-size="12">39 / 96 / 0.95</text>
+<rect x="302" y="555" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="576" font-size="12">31 / 99 / 0.95</text>
+<rect x="442" y="555" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="576" font-size="12">23 / 109 / 0.98</text>
+<rect x="582" y="555" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="576" font-size="12">7 / 113 / 0.96</text>
+<rect x="722" y="555" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="576" font-size="12">47 / 117 / 0.98</text>
+<rect x="22" y="640" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="661" font-size="12">15 / 135 / 0.89</text>
+<rect x="162" y="640" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="661" font-size="12">24 / 156 / 0.91</text>
+<rect x="302" y="640" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="661" font-size="12">8 / 158 / 0.96</text>
+<rect x="442" y="640" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="661" font-size="12">40 / 160 / 0.91</text>
+<rect x="582" y="640" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="661" font-size="12">16 / 162 / 0.83</text>
+<rect x="722" y="640" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="661" font-size="12">54 / 170 / 0.68</text>
+<rect x="22" y="725" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="746" font-size="12">32 / 176 / 0.87</text>
+<rect x="162" y="725" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="168" y="746" font-size="12">41 / 184 / 0.88</text>
+<rect x="302" y="725" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="308" y="746" font-size="12">33 / 198 / 0.82</text>
+<rect x="442" y="725" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="448" y="746" font-size="12">17 / 206 / 0.80</text>
+<rect x="582" y="725" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="588" y="746" font-size="12">9 / 209 / 0.79</text>
+<rect x="722" y="725" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="728" y="746" font-size="12">25 / 211 / 0.79</text>
+<rect x="22" y="810" width="120" height="35" rx="5" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="28" y="831" font-size="12">0 / 257 / 0.66</text>
+</svg>
